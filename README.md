@@ -20,3 +20,9 @@ Enter a driveway size and get the approved price instantly.
 
 Variables, lists, dictionaries, functions, conditionals,
 loops, and reading and writing files in Python.
+
+## Week 2 — Quote Agent
+
+`quote_agent.py` sends a customer question to a real AI model,
+but the price always comes from `get_quote()` in Python —
+the model writes the sentence, the code supplies the price.
