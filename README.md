@@ -1,0 +1,22 @@
+# Pressure Washing Quote Calculator
+
+A Python program for Robertson's Pressure Washing LLC.
+Enter a driveway size and get the approved price instantly.
+
+## Prices
+
+- 1-car driveway: $125
+- Standard 2-car driveway: $175
+- 3-car / oversized driveway: $250
+- Minimum per visit: $100
+
+## How to run
+
+1. Install Python 3.
+2. Run: python quote_calculator.py
+3. Type a size when asked: 1-car, 2-car, 3-car, or oversized.
+
+## What I learned building this
+
+Variables, lists, dictionaries, functions, conditionals,
+loops, and reading and writing files in Python.
