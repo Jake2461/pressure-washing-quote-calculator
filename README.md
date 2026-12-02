@@ -40,3 +40,10 @@ and patio as well as driveways.
 posting and scores it against my $75k+ / no-degree-required filters —
 code decides PASS/FAIL, never the model. `quote_agent.py` now runs
 as a chat loop until the customer types quit, saving each quote.
+
+## Week 5 - Jarvis Memory + Daily Briefing
+
+'jarvis.py' loads my Obsidian vault notes as long-term memory, adds
+today's facts in code as short-term memory, and writes a morning
+briefing from them. If an answer is not in the notes, it says
+"I don't know" instead of guessing
