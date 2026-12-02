@@ -26,3 +26,10 @@ loops, and reading and writing files in Python.
 `quote_agent.py` sends a customer question to a real AI model,
 but the price always comes from `get_quote()` in Python —
 the model writes the sentence, the code supplies the price.
+
+## Week 3 — Function Calling + Saved Quotes
+
+`quote_agent.py` now lets the model pick the service/size from the
+customer's own words (function calling), prices still always come from
+code, every quote is saved to `quotes.txt`, and it quotes sidewalk
+and patio as well as driveways.
