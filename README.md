@@ -33,3 +33,10 @@ the model writes the sentence, the code supplies the price.
 customer's own words (function calling), prices still always come from
 code, every quote is saved to `quotes.txt`, and it quotes sidewalk
 and patio as well as driveways.
+
+## Week 4 — Job Screener + Chat Loop
+
+`job_screen.py` extracts pay, degree, location, and role from a job
+posting and scores it against my $75k+ / no-degree-required filters —
+code decides PASS/FAIL, never the model. `quote_agent.py` now runs
+as a chat loop until the customer types quit, saving each quote.
