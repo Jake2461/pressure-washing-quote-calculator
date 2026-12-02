@@ -47,3 +47,9 @@ as a chat loop until the customer types quit, saving each quote.
 today's facts in code as short-term memory, and writes a morning
 briefing from them. If an answer is not in the notes, it says
 "I don't know" instead of guessing
+
+# Week 6 - Jarvis Search + Draft Actions
+`jarvis.py` now searches my notes by keyword and only loads the
+top matches, instead of loading everything. It can draft an email
+or text from those notes — but it never sends anything. I approve
+every draft before it goes out.
